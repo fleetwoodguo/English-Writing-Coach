@@ -1,0 +1,7 @@
+{
+  "provider": "glm",
+  "api_key": "在这里填入智谱 API Key",
+  "base_url": "https://open.bigmodel.cn/api/paas/v4",
+  "model": "glm-4-flash-250414",
+  "fallback_models": ["glm-4-flash"]
+}
